@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf9f4">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Кабинет студии «Ю-ль» — управление сайтом</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css?v=2">
+  <link rel="stylesheet" href="admin.css?v=2">
+  <script src="data/studio-seed.js?v=2" defer></script>
+  <script src="admin-api.js?v=2" defer></script>
+  <script src="admin.js?v=2" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-defs" aria-hidden="true">
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.2c.8 5.6 3.5 8.5 9.8 9.8-6.3 1.3-9 4.2-9.8 9.8-.8-5.6-3.5-8.5-9.8-9.8 6.3-1.3 9-4.2 9.8-9.8Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="4" width="7" height="7" rx="1.4"/><rect x="13.5" y="4" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M11.6 3.8H5.4a1.6 1.6 0 0 0-1.6 1.6v6.2a1.6 1.6 0 0 0 .47 1.13l7.4 7.4a1.6 1.6 0 0 0 2.26 0l6.2-6.2a1.6 1.6 0 0 0 0-2.26l-7.4-7.4a1.6 1.6 0 0 0-1.13-.47Z"/><circle cx="8.2" cy="8.2" r="1.2"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 20.5s6.5-5.6 6.5-10.5a6.5 6.5 0 1 0-13 0c0 4.9 6.5 10.5 6.5 10.5Z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="7.5" width="14" height="12.5" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10M4 17l4-4 3 3 2-2 4 4"/><circle cx="12.5" cy="11.5" r="1"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="9.5" rx="2"/><path d="M8 10.5V7.8a4 4 0 1 1 8 0v2.7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 10 6 6 6-6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 6.5h15M9.5 6.5V4.8a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.7M7 6.5l.8 12.2a1.5 1.5 0 0 0 1.5 1.3h5.4a1.5 1.5 0 0 0 1.5-1.3L17 6.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11.5" rx="1.8"/><path d="M15.5 8.5V6a1.8 1.8 0 0 0-1.8-1.8H6A1.8 1.8 0 0 0 4.2 6v7.7A1.8 1.8 0 0 0 6 15.5h2.5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.7"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.2A9.7 9.7 0 0 1 12 6c6 0 9.5 6 9.5 6a16.8 16.8 0 0 1-3.3 4M6.5 6.8C4 8.6 2.5 12 2.5 12s3.5 6 9.5 6c1.5 0 2.9-.3 4.1-.9"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15.5V4.5M7.5 9 12 4.5 16.5 9M4.5 15.5v3a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-3"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3.5" y="6" width="13" height="12" rx="2"/><path d="m16.5 10 4-2.5v9l-4-2.5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5 9.5-9.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5h.01"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8.5 8.5M18 13.5V18a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 18V7.5A1.5 1.5 0 0 1 6 6h4.5"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4.5H6.5a1.5 1.5 0 0 0-1.5 1.5v12a1.5 1.5 0 0 0 1.5 1.5H15M10 12h10m-3.5-3.5L20 12l-3.5 3.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M5.5 3.5h8.5l4.5 4.5v12.5h-13zM14 3.5V8h4.5M8.5 13h7M8.5 16.5h5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m4.5 16.5 10.7-10.7a1.8 1.8 0 0 1 2.5 0l1.5 1.5a1.8 1.8 0 0 1 0 2.5L8.5 20.5l-4.8.8z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5.5 10.5 6.5L8 18.5z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4.5v11M7.5 11.5 12 16l4.5-4.5M4.5 19.5h15"/></symbol>
+  </svg>
+
+  <!-- Экран начальной загрузки -->
+  <section id="boot-screen" class="boot-screen" aria-live="polite">
+    <div class="boot-card">
+      <img src="assets/wordmark.webp" alt="Студия «Ю-ль»" class="boot-logo">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Открываем кабинет студии…</p>
+    </div>
+  </section>
+
+  <!-- Экран входа -->
+  <section id="login-screen" class="login-screen" hidden>
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="assets/wordmark.webp" alt="Студия «Ю-ль»" width="118" height="49">
+        <span id="login-mode-pill" class="mode-pill">Подключение…</span>
+      </div>
+      <p class="eyebrow"><span></span>Управление сайтом</p>
+      <h1 class="login-title">Кабинет <em>студии</em></h1>
+      <p class="login-subtitle">Здесь можно менять цены и описания процедур, добавлять фотографии, видео и обновлять контакты.</p>
+
+      <form id="login-form" class="login-form" novalidate>
+        <div class="field">
+          <label for="login-username">Логин</label>
+          <input id="login-username" name="username" type="text" autocomplete="username" placeholder="Введите логин" required>
+        </div>
+
+        <div class="field">
+          <label for="login-password">Пароль для входа</label>
+          <div class="password-wrap">
+            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Введите пароль" required>
+            <button type="button" class="icon-btn toggle-pass-btn" data-toggle-password="login-password" aria-label="Показать пароль">
+              <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <p id="login-error" class="form-alert form-alert-error" role="alert" hidden></p>
+
+        <button type="submit" id="login-submit" class="pill pill-dark login-submit">Войти в кабинет</button>
+      </form>
+
+      <div id="local-file-box" class="offline-notice" hidden>
+        <div class="default-hint">
+          <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+          <div>
+            <strong>Открыто напрямую из папки:</strong> можно менять процедуры, тексты и цены прямо в браузере и сразу проверять <code>index.html</code> из этой же папки.
+            <br>На сервере (<code>Запустить-сайт.bat</code> или хостинг) вход защищён логином и паролем.
+          </div>
+        </div>
+        <button type="button" id="enter-local-btn" class="pill pill-dark login-submit">Открыть редактор из папки</button>
+      </div>
+
+      <div id="server-offline-box" class="offline-notice" hidden>
+        <p class="form-alert form-alert-error" role="status">
+          Сервер управления не запущен. Запустите сайт через Node-сервер (<code>npm start</code>), чтобы входить по логину и паролю и сохранять изменения на сайте.
+        </p>
+        <button type="button" id="retry-connect-btn" class="pill pill-dark login-submit">Повторить подключение</button>
+      </div>
+
+      <div class="login-footer">
+        <a href="index.html" class="text-link">Вернуться на публичный сайт</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Основной интерфейс админки -->
+  <div id="app-shell" class="app-shell" hidden>
+    <header class="topbar">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="index.html" target="_blank" rel="noopener" title="Открыть сайт студии в новой вкладке">
+          <img src="assets/wordmark.webp" alt="Студия «Ю-ль»" width="96" height="40">
+          <span class="topbar-subtitle">Кабинет</span>
+        </a>
+        <span id="mode-badge" class="mode-badge" title="Режим сохранения данных">
+          <span class="mode-dot" aria-hidden="true"></span>
+          <span id="mode-badge-text">Загрузка…</span>
+        </span>
+      </div>
+
+      <div class="topbar-actions">
+        <a href="index.html" target="_blank" rel="noopener" class="pill pill-outline topbar-site-link">
+          <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+          <span>Открыть сайт</span>
+        </a>
+        <button type="button" id="save-btn" class="pill pill-gold save-btn" disabled>
+          <span class="dirty-dot" aria-hidden="true"></span>
+          <span id="save-btn-text">Сохранено</span>
+        </button>
+        <button type="button" id="logout-btn" class="icon-btn topbar-logout" title="Выйти из кабинета" aria-label="Выйти из кабинета">
+          <svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <nav class="admin-nav" aria-label="Разделы кабинета">
+        <button type="button" class="nav-item" data-tab="services" aria-current="page">
+          <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>
+          <span class="nav-text">
+            <strong>Процедуры и Vortex</strong>
+            <small>Прайс, фото, видео</small>
+          </span>
+        </button>
+        <button type="button" class="nav-item" data-tab="hero">
+          <svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg>
+          <span class="nav-text">
+            <strong>Первый экран и Промо</strong>
+            <small>Слайды, акция 850 ₽</small>
+          </span>
+        </button>
+        <button type="button" class="nav-item" data-tab="discounts">
+          <svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>
+          <span class="nav-text">
+            <strong>Скидки и акции</strong>
+            <small>Карточки скидок</small>
+          </span>
+        </button>
+        <button type="button" class="nav-item" data-tab="studio">
+          <svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>
+          <span class="nav-text">
+            <strong>О студии и Контакты</strong>
+            <small>Адрес, QR, меню, SEO</small>
+          </span>
+        </button>
+        <button type="button" class="nav-item" data-tab="media">
+          <svg class="icon" aria-hidden="true"><use href="#i-images"/></svg>
+          <span class="nav-text">
+            <strong>Медиатека</strong>
+            <small>Все фото и видео</small>
+          </span>
+        </button>
+        <button type="button" class="nav-item" data-tab="settings">
+          <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+          <span class="nav-text">
+            <strong>Доступ и копии</strong>
+            <small>Логин, пароль, копии</small>
+          </span>
+        </button>
+      </nav>
+
+      <main id="main-panel" class="main-panel" tabindex="-1">
+        <section id="view-services" class="view-section"></section>
+        <section id="view-hero" class="view-section" hidden></section>
+        <section id="view-discounts" class="view-section" hidden></section>
+        <section id="view-studio" class="view-section" hidden></section>
+        <section id="view-media" class="view-section" hidden></section>
+        <section id="view-settings" class="view-section" hidden></section>
+      </main>
+    </div>
+
+    <!-- Плавающая панель сохранения на телефоне -->
+    <div id="mobile-save-bar" class="mobile-save-bar" hidden>
+      <div class="mobile-save-info">
+        <span class="dirty-dot" aria-hidden="true"></span>
+        <span>Есть несохранённые правки</span>
+      </div>
+      <button type="button" id="mobile-save-btn" class="pill pill-gold">Сохранить</button>
+    </div>
+  </div>
+
+  <!-- Выдвижной редактор процедуры -->
+  <div id="service-drawer-backdrop" class="drawer-backdrop" hidden>
+    <aside id="service-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-header">
+        <button type="button" id="drawer-close-back" class="pill pill-outline drawer-back-btn">
+          <svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>
+          <span>К списку</span>
+        </button>
+        <div class="drawer-heading">
+          <span id="drawer-subtitle" class="drawer-subtitle">Редактирование</span>
+          <h2 id="drawer-title">Процедура</h2>
+        </div>
+        <div class="drawer-header-actions">
+          <button type="button" id="drawer-save-btn" class="pill pill-gold pill-sm drawer-save-btn">Сохранить на сайте</button>
+          <button type="button" id="drawer-done-btn" class="pill pill-dark pill-sm drawer-done-btn">Готово</button>
+        </div>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Выбор медиа из медиатеки -->
+  <dialog id="media-picker-dialog" class="admin-dialog media-picker-dialog" aria-labelledby="media-picker-title">
+    <div class="dialog-head">
+      <div>
+        <p class="eyebrow"><span></span>Галерея студии</p>
+        <h2 id="media-picker-title">Выбрать файл</h2>
+      </div>
+      <button type="button" class="icon-btn dialog-close-btn" data-dialog-close aria-label="Закрыть">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div id="media-picker-body" class="dialog-body"></div>
+  </dialog>
+
+  <!-- Подтверждение действий -->
+  <dialog id="confirm-dialog" class="admin-dialog confirm-dialog" aria-labelledby="confirm-title">
+    <div class="dialog-head">
+      <h2 id="confirm-title">Подтвердите действие</h2>
+      <button type="button" class="icon-btn dialog-close-btn" data-dialog-close aria-label="Закрыть">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p id="confirm-message" class="confirm-message"></p>
+      <div id="confirm-extra" class="confirm-extra" hidden></div>
+      <div class="dialog-actions">
+        <button type="button" id="confirm-cancel-btn" class="pill pill-outline">Отмена</button>
+        <button type="button" id="confirm-ok-btn" class="pill pill-dark">Подтвердить</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Предпросмотр изображения или видео -->
+  <dialog id="preview-dialog" class="admin-dialog preview-dialog" aria-labelledby="preview-title">
+    <div class="dialog-head">
+      <h2 id="preview-title">Просмотр</h2>
+      <button type="button" class="icon-btn dialog-close-btn" data-dialog-close aria-label="Закрыть">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div id="preview-body" class="dialog-body preview-body"></div>
+  </dialog>
+
+  <!-- Уведомления -->
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>
