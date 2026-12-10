@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>Ю-ль — студия эстетики тела и лица в Астрахани</title>
+  <meta name="description" content="Студия «Ю-ль» в Астрахани. Массаж Vortex, RF-лифтинг, уход за лицом, обёртывания и ЭЛОС. Выберите процедуры и свяжитесь со студией в удобном мессенджере.">
+  <meta property="og:title" content="Ю-ль — студия эстетики тела и лица в Астрахани">
+  <meta property="og:description" content="Процедуры, комплексы Vortex и запись в студию. Сеанс-знакомство — 850 ₽.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="assets/provided/photo-4.webp">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css?v=2">
+  <link rel="stylesheet" href="site.css?v=2">
+  <script src="data/studio-seed.js?v=2" defer></script>
+  <script src="admin-api.js?v=2" defer></script>
+  <script src="booking.js?v=2" defer></script>
+  <script src="site.js?v=2" defer></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-defs" aria-hidden="true">
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.8 11.7a8.8 8.8 0 0 1-13 7.8l-4.6 1.3 1.3-4.4A8.8 8.8 0 1 1 20.8 11.7Z"/><path d="M8.6 7.4c-.5.1-1 .7-.9 1.5.3 2.7 4.5 6.9 7.3 6.8.9 0 1.4-.7 1.5-1.3l-2.4-1.2-.9.9a8 8 0 0 1-3.3-3.2l.8-.9-1.1-2.5Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7.4 3.6 2.4 4.5-1.9 2a15.8 15.8 0 0 0 6 6l2-1.9 4.5 2.4-.4 3c-.1.8-.8 1.3-1.7 1.2C10.2 19.9 4.1 13.8 3.2 5.7c-.1-.9.4-1.6 1.2-1.7Z"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="8" width="14" height="12" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10M4 17l4-4 3 3 2-2 4 4"/><circle cx="13" cy="12" r="1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 1.8c.8 6 3.7 9 10.2 10.2-6.5 1.2-9.4 4.2-10.2 10.2C11.2 16.2 8.3 13.2 1.8 12 8.3 10.8 11.2 7.8 12 1.8Z"/></symbol>
+  </svg>
+  <a href="#main" class="skip-link">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Студия «Ю-ль», на главную">
+        <img src="assets/wordmark.webp" alt="" width="101" height="42">
+        <span id="brand-subtitle">Студия эстетики<br>тела и лица</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#procedures" data-nav="procedures">Процедуры</a>
+        <a href="#courses" data-nav="courses">Комплексы</a>
+        <a href="#discounts" data-nav="discounts">Скидки</a>
+        <a href="#studio" data-nav="studio">О студии</a>
+        <a href="#contacts" data-nav="contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" id="header-phone" href="tel:+79610543963">+7 961 054-39-63</a>
+        <button class="pill pill-dark header-book" type="button" data-book aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span id="header-book-label">Записаться</span>
+        </button>
+        <button type="button" class="menu-toggle icon-button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" id="hero-visual" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker" id="hero-eyebrow"><span></span>Студия «Ю-ль» · Астрахань</p>
+          <h1 id="hero-title">Эстетика тела<br><em>и лица</em></h1>
+          <p class="hero-intro" id="hero-intro">Аппаратный массаж, обёртывания и уход за кожей в&nbsp;студии «Ю-ль».</p>
+          <div class="hero-actions">
+            <a class="pill pill-gold" id="hero-primary-cta" href="#procedures">Выбрать процедуру</a>
+            <button class="hero-link" id="hero-secondary-cta" type="button" data-book aria-haspopup="dialog">Связаться со студией</button>
+          </div>
+        </div>
+        <div class="hero-logo-badge" aria-hidden="true">
+          <img src="assets/hero-logo.webp" width="520" height="425" alt="">
+        </div>
+        <div class="hero-gallery" id="hero-gallery" role="group" aria-label="Фотографии направлений студии">
+          <span id="hero-caption" aria-live="polite"></span>
+          <div class="hero-selectors" id="hero-selectors"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-offer" id="intro-offer" aria-label="Первое посещение">
+      <div class="wrap offer-inner">
+        <svg class="offer-spark" aria-hidden="true"><use href="#i-spark"/></svg>
+        <h2 id="offer-title">Сеанс-знакомство</h2>
+        <span class="offer-description" id="offer-description">Вакуумно-роликовый массаж для женщин</span>
+        <span class="offer-price" id="offer-price">850&nbsp;₽</span>
+        <button class="text-link" id="offer-button" type="button" data-service="roller-w">Подробнее</button>
+      </div>
+    </section>
+
+    <section class="wrap catalog section-space" id="procedures" aria-labelledby="procedures-title">
+      <div class="catalog-heading">
+        <h2 class="section-title" id="procedures-title" tabindex="-1">Процедуры <em>и цены</em></h2>
+        <div class="filters" id="catalog-filters" role="group" aria-label="Направление процедур"></div>
+      </div>
+      <p class="sr-only" id="catalog-status" aria-live="polite"></p>
+      <div id="service-grid" class="service-grid"></div>
+      <div class="catalog-more" id="catalog-more"><button type="button" class="pill pill-outline" id="show-more">Показать все процедуры</button></div>
+      <noscript><p>Для выбора процедур и просмотра цен включите JavaScript. Связаться со студией можно по телефону <a href="tel:+79610543963">+7 961 054-39-63</a>.</p></noscript>
+    </section>
+
+    <section class="courses" id="courses" aria-labelledby="courses-title">
+      <div class="wrap course-layout">
+        <div class="course-intro">
+          <p class="eyebrow" id="courses-eyebrow"><span></span>Курсы процедур</p>
+          <h2 class="section-title" id="courses-title">Комплексы<br><em>Vortex</em></h2>
+          <p id="courses-description">Программы на основе вакуумно-роликового массажа. Выберите сочетание техник и посмотрите, сколько сеансов входит в курс.</p>
+          <div class="machine-photo" id="courses-machine"><img id="courses-machine-image" loading="lazy" src="assets/provided/photo-3.webp" width="736" height="1232" alt="Аппарат Vortex из прайса студии"></div>
+        </div>
+        <div class="course-list" id="course-list"></div>
+      </div>
+    </section>
+
+    <section class="discounts" id="discounts" aria-labelledby="discount-title">
+      <div class="wrap section-space">
+        <h2 class="section-title" id="discount-title">Скидки <em>студии</em></h2>
+        <div class="discount-grid" id="discount-grid"></div>
+      </div>
+    </section>
+
+    <section class="wrap studio-contact section-space" id="studio" aria-labelledby="studio-title">
+      <div class="studio-about">
+        <p class="eyebrow" id="studio-about-eyebrow"><span></span>О студии</p>
+        <h2 id="studio-title" class="section-title">Студия <em>«Ю-ль»</em></h2>
+        <p id="studio-about-text">В студии «Ю-ль» предлагают аппаратные методики для тела и лица. В одну заявку можно включить, например, курс массажа Vortex, уход за лицом и бандажное обёртывание.</p>
+        <img class="studio-sign" id="studio-logo" loading="lazy" src="assets/studio-logo.webp" width="170" height="139" alt="Фирменный знак студии эстетики тела и лица">
+      </div>
+      <div class="contact-card" id="contacts">
+        <p class="eyebrow" id="contacts-eyebrow"><span></span>Контакты</p>
+        <h3 id="contacts-title">Запись в студию</h3>
+        <p id="contacts-address">Астрахань, ул. Котовского, 8а, 2-й этаж. Приём по предварительной записи.</p>
+        <a class="map-link text-link" id="contacts-map" href="https://2gis.ru/astrakhan/geo/70000001087832919" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+        <a class="contact-phone" id="contacts-phone" href="tel:+79610543963">+7 961 054-39-63</a>
+        <button type="button" class="pill pill-dark" data-book aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span id="contacts-book-label">Выбрать мессенджер</span></button>
+      </div>
+      <div class="studio-socials" id="studio-socials" aria-label="Каналы студии"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <a class="brand footer-brand" href="#top" aria-label="Студия «Ю-ль», наверх"><img src="assets/wordmark.webp" width="83" height="34" alt=""></a>
+      <span id="footer-tagline">Студия эстетики тела и лица</span>
+      <a class="text-link" id="footer-vk" href="https://vk.ru/jul30" target="_blank" rel="noopener">Канал ВКонтакте</a>
+      <a class="text-link" id="footer-max" href="https://max.ru/join/sVFfmWtYjclf-Pte9vg8GqLpncCXVRn-QYPk1M9dLq0" target="_blank" rel="noopener">Канал в MAX</a>
+      <button type="button" class="text-link" id="open-credits">Фотографии</button>
+      <button type="button" class="text-link" id="open-legal">Информация для пользователя</button>
+      <a class="text-link" href="#top">Наверх</a>
+    </div>
+    <p class="wrap footer-note" id="footer-note">Информация на сайте носит исключительно справочный и ознакомительный характер и не является публичной офертой (ст. 437 ГК РФ). Администрация сайта не оказывает услуги, представленные в каталоге, и не участвует в расчётах между заказчиком и исполнителем. По вопросам размещения и удаления карточек обращайтесь: +7 961 054-39-63.</p>
+  </footer>
+  <div class="booking-dock" id="booking-dock" hidden>
+    <button type="button" class="pill pill-dark" data-book aria-haspopup="dialog">Моя запись <span id="selection-count">0</span></button>
+  </div>
+
+  <dialog id="service-dialog" aria-labelledby="detail-title" class="service-dialog">
+    <div class="detail-layout">
+      <div class="detail-gallery">
+        <img id="detail-image" alt="">
+        <video id="detail-video" controls playsinline preload="none" hidden></video>
+        <div class="detail-placeholder" id="detail-placeholder" hidden aria-hidden="true">
+          <svg class="detail-placeholder-mark" aria-hidden="true"><use href="#i-spark"/></svg>
+          <span class="detail-placeholder-brand">Ю-ль</span>
+          <p class="detail-placeholder-text">Фотографии процедуры скоро появятся</p>
+        </div>
+        <div class="detail-thumbs" role="group" aria-label="Выбор фотографии или видео услуги"></div>
+        <span class="illustration-label">Материал студии</span>
+      </div>
+      <div class="detail-content">
+        <p class="eyebrow" id="detail-category"></p>
+        <h2 id="detail-title" tabindex="-1"></h2>
+        <p id="detail-description"></p><dl id="detail-schedule"></dl>
+        <fieldset class="detail-rates" id="detail-rates"><legend></legend></fieldset>
+        <div id="detail-notes"></div>
+        <div class="detail-actions">
+          <button class="pill pill-dark" id="detail-book" type="button">Перейти к записи</button>
+          <button class="detail-another text-link" id="detail-add" type="button">Добавить и выбрать ещё</button>
+        </div>
+        <a class="original-price" id="original-price" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Оригинал прайса студии</a>
+      </div>
+    </div>
+    <button type="button" class="dialog-close icon-button" aria-label="Закрыть карточку"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </dialog>
+  <dialog id="booking-dialog" aria-labelledby="booking-title" class="booking-dialog">
+    <div class="booking-content">
+      <p class="eyebrow"><span></span>Связь со студией</p>
+      <h2 id="booking-title" tabindex="-1">Заявка на запись</h2>
+      <p id="booking-intro"></p>
+      <ul id="booking-items" aria-label="Выбранные услуги"></ul>
+      <div id="booking-total" hidden><span>Сумма по прайсу</span><strong></strong></div>
+      <button class="text-link select-more" id="choose-more" type="button">Выбрать процедуры</button>
+      <div class="booking-send">
+        <h3>Куда написать?</h3>
+        <p>В WhatsApp текст откроется в чате. Для MAX скопируйте его перед переходом.</p>
+        <details id="message-details"><summary>Текст сообщения</summary><textarea id="booking-message" rows="4" readonly aria-label="Текст сообщения для студии"></textarea></details>
+        <button type="button" id="copy-request" class="text-link">Скопировать текст</button>
+        <span class="copy-status" id="copy-status" role="status"></span>
+        <div class="messengers">
+          <a id="send-whatsapp" class="pill pill-dark" href="https://wa.me/79610543963" target="_blank" rel="noopener">WhatsApp</a>
+          <a id="send-max" class="pill pill-outline" href="https://max.ru/u/f9LHodD0cOIjHt8iCDK9sM2glplXDYCEmoYX3v1yoF34Pm3nQtOTPDKVI7A" target="_blank" rel="noopener">Личный MAX</a>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="dialog-close icon-button" aria-label="Закрыть заявку"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </dialog>
+  <dialog id="credits-dialog" aria-labelledby="credits-title" class="credits-dialog">
+    <div class="credits-content">
+      <h2 id="credits-title" tabindex="-1">Фотографии</h2>
+      <p id="credits-notice"></p>
+      <div id="credit-list"></div>
+    </div>
+    <button type="button" class="dialog-close icon-button" aria-label="Закрыть информацию о материалах"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </dialog>
+  <dialog id="legal-dialog" aria-labelledby="legal-title" class="credits-dialog">
+    <div class="credits-content">
+      <p class="eyebrow"><span></span>Правовая информация</p>
+      <h2 id="legal-title" tabindex="-1">Информация для пользователя</h2>
+      <p><strong>Внимание!</strong> Вы находитесь на странице информационного каталога, а не на официальном сайте мастера. Нажимая кнопку, вы переходите в мессенджер для прямой связи с исполнителем. Администрация каталога не является стороной сделки, не гарантирует актуальность цен и не несёт ответственности за качество услуг и договорённости между вами и мастером.</p>
+      <p>Информация на сайте носит исключительно справочный и ознакомительный характер и не является публичной офертой (ст. 437 ГК РФ). Администрация сайта не оказывает услуги, представленные в каталоге, и не участвует в расчётах между заказчиком и исполнителем. По вопросам размещения и удаления карточек обращайтесь: <a href="tel:+79610543963">+7 961 054-39-63</a>.</p>
+      <p>Файлы cookie и локальное хранилище браузера используются для корректной работы сайта, сохранения выбранных процедур и запоминания вашего согласия.</p>
+    </div>
+    <button type="button" class="dialog-close icon-button" aria-label="Закрыть информацию для пользователя"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </dialog>
+  <aside id="cookie-banner" class="cookie-banner" role="region" aria-label="Уведомление о cookie" hidden>
+    <p class="cookie-text">Мы используем cookie-файлы для корректной работы сайта и сохранения выбранных процедур. <button type="button" class="text-link" id="cookie-more">Подробнее</button></p>
+    <button type="button" class="pill pill-dark" id="cookie-accept">Принять</button>
+  </aside>
+
+  <template id="service-card-template">
+    <article class="service-card">
+      <div class="card-image">
+        <img class="card-cover" loading="lazy" alt="">
+        <div class="card-placeholder" hidden aria-hidden="true">
+          <svg class="card-placeholder-mark" aria-hidden="true"><use href="#i-spark"/></svg>
+          <span class="card-placeholder-brand">Ю-ль</span>
+          <span class="card-placeholder-text">Скоро появится фото</span>
+        </div>
+        <span class="card-category"></span>
+        <span class="card-photos" aria-hidden="true"><svg class="icon"><use href="#i-images"/></svg><span class="card-photos-label"></span></span>
+      </div>
+      <div class="card-info">
+        <h3></h3>
+        <p class="card-caption"></p>
+        <div class="card-bottom"><span class="card-price"></span><span class="card-detail">Подробнее <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+      </div>
+      <button type="button" class="card-hit"></button>
+    </article>
+  </template>
+  <template id="course-template">
+    <article class="course-item">
+      <div class="course-label"><h3></h3><p></p></div>
+      <span class="course-price"></span>
+      <span class="course-expand" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+      <button type="button" class="card-hit"></button>
+    </article>
+  </template>
+</body>
+</html>
