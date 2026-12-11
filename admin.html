@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="admin.css?v=2">
   <script src="data/studio-seed.js?v=2" defer></script>
   <script src="admin-api.js?v=2" defer></script>
+  <script src="github-admin.js?v=1" defer></script>
   <script src="admin.js?v=2" defer></script>
 </head>
 <body>
@@ -66,19 +67,20 @@
 
       <form id="login-form" class="login-form" novalidate>
         <div class="field">
-          <label for="login-username">Логин</label>
-          <input id="login-username" name="username" type="text" autocomplete="username" placeholder="Введите логин" required>
+          <label for="login-username">Логин GitHub</label>
+          <input id="login-username" name="username" type="text" autocomplete="username" placeholder="Ваш логин GitHub" required>
         </div>
 
         <div class="field">
-          <label for="login-password">Пароль для входа</label>
+          <label for="login-password">GitHub-токен для этого репозитория</label>
           <div class="password-wrap">
-            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Введите пароль" required>
+            <input id="login-password" name="password" type="password" autocomplete="off" placeholder="github_pat_… или ghp_…" required>
             <button type="button" class="icon-btn toggle-pass-btn" data-toggle-password="login-password" aria-label="Показать пароль">
               <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
             </button>
           </div>
         </div>
+        <p class="login-subtitle">Нужен fine-grained token с доступом к <code>yulia-site</code> и правом <code>Contents: Read and write</code>. Токен хранится только до закрытия вкладки; никому его не отправляйте.</p>
 
         <p id="login-error" class="form-alert form-alert-error" role="alert" hidden></p>
 

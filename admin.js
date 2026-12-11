@@ -115,7 +115,7 @@
   }
 
   function isServerMode(mode) {
-    return mode === "server" || mode === "remote" || mode === "api";
+    return mode === "server" || mode === "remote" || mode === "api" || mode === "github";
   }
 
   function isLocalFileMode(mode) {
@@ -724,14 +724,15 @@
 
   function updateModeBadges() {
     const server = isServerMode(state.mode);
+    const github = state.mode === "github";
     const localFile = isLocalFileMode(state.mode);
     const fullText = server
-      ? "Сервер подключён"
+      ? (github ? "GitHub подключён" : "Сервер подключён")
       : localFile
         ? "Открыто из папки"
         : "Сервер не запущен";
     const shortText = server
-      ? "Сервер"
+      ? (github ? "GitHub" : "Сервер")
       : localFile
         ? "Папка"
         : "Офлайн";
@@ -743,7 +744,7 @@
     if (dom.modeBadge) {
       dom.modeBadge.classList.toggle("is-server", server);
       dom.modeBadge.title = server
-        ? "Изменения сохраняются на сервере и сразу видны на сайте"
+        ? (github ? "Изменения сохраняются коммитом в GitHub; публикация может занять несколько минут" : "Изменения сохраняются на сервере и сразу видны на сайте")
         : localFile
           ? "Локальный режим из папки: правки видны в этом браузере, для записи в файлы выберите «Сохранить в папку data» в настройках"
           : "Сервер управления не обнаружен";
@@ -3874,6 +3875,7 @@
 
   function renderSettingsView() {
     const server = isServerMode(state.mode);
+    const github = state.mode === "github";
     const localFile = isLocalFileMode(state.mode);
 
     const header = el("div", { className: "section-header" },
@@ -3886,10 +3888,12 @@
 
     const modePanel = el("section", { className: "panel " + (server ? "panel-sage" : "panel-warm") },
       el("div", { className: "panel-header" },
-        el("h2", { className: "card-heading" }, server ? "Сервер подключён" : (localFile ? "Локальный режим из папки (file://)" : "Сервер не подключён"))
+        el("h2", { className: "card-heading" }, github ? "GitHub подключён" : (server ? "Сервер подключён" : (localFile ? "Локальный режим из папки (file://)" : "Сервер не подключён")))
       ),
       el("p", { style: { color: "var(--muted)", fontSize: "0.94rem" } },
-        server
+        github
+          ? "Сохранение создаёт коммит в GitHub. GitHub Pages обновляет сайт через несколько минут. Токен действует только в этой вкладке."
+          : server
           ? "Кабинет работает с сервером студии. Все нажатия «Сохранить изменения» сразу обновляют сайт для всех посетителей."
           : localFile
             ? "Сейчас кабинет открыт напрямую из папки без сервера. Правки сразу видны в index.html в этом браузере, а ниже можно записать обновлённые studio-data.json и studio-seed.js в папку dist/data."
@@ -4009,7 +4013,12 @@
       )
     );
 
-    const passwordPanel = server
+    const passwordPanel = github
+      ? el("section", { className: "panel" },
+          el("div", { className: "panel-header" },
+            el("div", {}, el("h2", { className: "card-heading" }, "Доступ к GitHub"),
+              el("p", {}, "Токен создаётся и отзывается в настройках GitHub. Для нового токена выйдите из кабинета и войдите снова."))))
+      : server
       ? el("section", { className: "panel" },
           el("div", { className: "panel-header" },
             el("div", {},
